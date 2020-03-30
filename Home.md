@@ -16,13 +16,13 @@ Verion: Python 3.7
 
 2. Install packages (stick with the order)
 
-   a). pip3.7 install  C:\...\GDAL‑3.0.4‑cp37‑cp37m‑win_amd64.whl
+   a). 'C:\Users\...\Python\Python37\Scripts>pip3.7 install  C:\...\GDAL‑3.0.4‑cp37‑cp37m‑win_amd64.whl'
 
-   b). pip3.7 install C:\...\Fiona‑1.8.13‑cp37‑cp37m‑win_amd64.whl
+   b). 'C:\Users\...\Python\Python37\Scripts>pip3.7 install C:\...\Fiona‑1.8.13‑cp37‑cp37m‑win_amd64.whl'
 
-   c). pip3.7 install C:\...\pyproj‑2.6.0‑cp37‑cp37m‑win_amd64.whl
+   c). 'C:\Users\...\Python\Python37\Scripts>pip3.7 install C:\...\pyproj‑2.6.0‑cp37‑cp37m‑win_amd64.whl'
 
-   d). pip3.7 install C:\...\Rtree‑0.9.4‑cp37‑cp37m‑win_amd64.whl
+   d). 'C:\Users\...\Python\Python37\Scripts>pip3.7 install C:\...\Rtree‑0.9.4‑cp37‑cp37m‑win_amd64.whl'
 
 
 3. Given no erros, now it's good to go
@@ -30,5 +30,6 @@ Verion: Python 3.7
    `C:\Users\...\Python\Python37\Scripts>pip3.7.exe intall geopandas`
 
 4. Test it with IDEL (version 3.7.4)
+
    '>>> import geopandas as pdg'
    '>>>' 

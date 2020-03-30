@@ -6,10 +6,10 @@ Verion: Python 3.7
 
 ## Dependencies:
 
-GDAL‑3.0.4‑cp37‑cp37m‑win_amd64.whl
-Fiona‑1.8.13‑cp37‑cp37m‑win_amd64.whl
-pyproj‑2.6.0‑cp37‑cp37m‑win_amd64.whl
-Rtree‑0.9.4‑cp37‑cp37m‑win_amd64.whl
+1. GDAL‑3.0.4‑cp37‑cp37m‑win_amd64.whl
+2. Fiona‑1.8.13‑cp37‑cp37m‑win_amd64.whl
+3. pyproj‑2.6.0‑cp37‑cp37m‑win_amd64.whl
+4. Rtree‑0.9.4‑cp37‑cp37m‑win_amd64.whl
 
 ## Steps:
 1. Download the files that match the platforma nd verions from https://www.lfd.uci.edu/~gohlke/pythonlibs/

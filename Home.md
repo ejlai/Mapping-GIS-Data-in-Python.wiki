@@ -25,9 +25,10 @@ Verion: Python 3.7
    d). pip3.7 install C:\...\Rtree‑0.9.4‑cp37‑cp37m‑win_amd64.whl
 
 
-3. Given no erros, now it's good to go:
-C:\Users\...\Python\Python37\Scripts>pip3.7.exe intall geopandas
+3. Given no erros, now it's good to go
+
+   `C:\Users\...\Python\Python37\Scripts>pip3.7.exe intall geopandas`
 
 4. Test it with IDEL (version 3.7.4)
->>> import geopandas as pdg
->>> 
+   '>>> import geopandas as pdg'
+   '>>>' 

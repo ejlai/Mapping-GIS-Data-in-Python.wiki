@@ -13,15 +13,16 @@ Verion: Python 3.7
 
 ## Steps:
 1. Download the files that match the platforma nd verions from https://www.lfd.uci.edu/~gohlke/pythonlibs/
-a. Install packages (stick with the order)
 
-b. pip3.7 install  C:\...\GDAL‑3.0.4‑cp37‑cp37m‑win_amd64.whl
+2. Install packages (stick with the order)
 
-c. pip3.7 install C:\...\Fiona‑1.8.13‑cp37‑cp37m‑win_amd64.whl
+   a). pip3.7 install  C:\...\GDAL‑3.0.4‑cp37‑cp37m‑win_amd64.whl
 
-d. pip3.7 install C:\...\pyproj‑2.6.0‑cp37‑cp37m‑win_amd64.whl
+   b). pip3.7 install C:\...\Fiona‑1.8.13‑cp37‑cp37m‑win_amd64.whl
 
-e. pip3.7 install C:\...\Rtree‑0.9.4‑cp37‑cp37m‑win_amd64.whl
+   c). pip3.7 install C:\...\pyproj‑2.6.0‑cp37‑cp37m‑win_amd64.whl
+
+   d). pip3.7 install C:\...\Rtree‑0.9.4‑cp37‑cp37m‑win_amd64.whl
 
 
 3. Given no erros, now it's good to go:
